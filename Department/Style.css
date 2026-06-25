@@ -1,0 +1,37 @@
+
+        body{
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .gradient-bg{
+            background: linear-gradient(
+                -45deg,
+                #2563eb,
+                #1e40af,
+                #3b82f6,
+                #60a5fa
+            );
+            background-size: 400% 400%;
+            animation: gradientMove 10s ease infinite;
+        }
+
+        @keyframes gradientMove{
+            0%{background-position:0% 50%;}
+            50%{background-position:100% 50%;}
+            100%{background-position:0% 50%;}
+        }
+
+        .glass{
+            backdrop-filter: blur(12px);
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .floating{
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float{
+            0%,100%{transform: translateY(0);}
+            50%{transform: translateY(-15px);}
+        }
